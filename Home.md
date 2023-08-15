@@ -2,10 +2,8 @@
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
+Here is course plan
 21-22 August | Introduction\ Network Socket | socket
-
 28-29 August | Static Web Application | servlet
 4-5 September | Dynamic Scripting Language | jsp
 11-12 September | Client Scripting | javascript
@@ -18,7 +16,3 @@
 13-14 November | Project |  
 20-21 November | Project |  
 27-28 November | Presentation |  
-
-<!--EndFragment-->
-</body>
-</html>
