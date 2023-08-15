@@ -3,8 +3,11 @@
 <html>
 <body>
 Here is course plan
-21-22 August | Introduction\ Network Socket | socket
-28-29 August | Static Web Application | servlet
+
+| Dates | Content | Lab
+| ------------- | ------------- |------------- |
+|21-22 August | Introduction\ Network Socket | socket|
+|28-29 August | Static Web Application | servlet|
 4-5 September | Dynamic Scripting Language | jsp
 11-12 September | Client Scripting | javascript
 18-16 September | Web Service | spring boot
