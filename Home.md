@@ -12,9 +12,10 @@ Here is course plan
 11-12 September | MVC | spring mvc
 18-16 September |  Client Scripting   | Java script
 25-26 September | Web Service  | spring boot
-2-3 October | Data Persistence  | jpa
-16-17  October | Application Architecture | 3tier
-30-31 October | Containerisation | docker
+2-3 October | Data Persistence  | 
+|Midterm|
+16-17  October | Advance Data Persistence | jpa
+30-31 October | Application Architecture Deployment| 3tier
 6-7 November | DevOps | web deployment
 13-14 November | Project |  
 20-21 November | Project |  
