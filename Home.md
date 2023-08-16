@@ -8,12 +8,12 @@ Here is course plan
 | ------------- | ------------- |------------- |
 |21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | socket|
 |28-29 August | Server-side Scripting | servlet|
-4-5 September | Dynamic Scripting Language | jsp
-11-12 September | Client Scripting | javascript
-18-16 September | Web Service | spring boot
-25-26 September | Data Persistence | jpa
-2-3 October | Application Architecture | 3tier
-16-17  October | Cloud Computing | cloud
+4-5 September | Server Page| jsp
+11-12 September | MVC | spring mvc
+18-16 September |  Client Scripting   | Java script
+25-26 September | Web Service  | spring boot
+2-3 October | Data Persistence  | jpa
+16-17  October | Application Architecture | 3tier
 30-31 October | Containerisation | docker
 6-7 November | DevOps | web deployment
 13-14 November | Project |  
