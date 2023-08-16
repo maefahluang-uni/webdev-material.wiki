@@ -7,7 +7,7 @@ Here is course plan
 | Dates | Content | Lab
 | ------------- | ------------- |------------- |
 |21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | socket|
-|28-29 August | Static Web Application | servlet|
+|28-29 August | Server-side Scripting | servlet|
 4-5 September | Dynamic Scripting Language | jsp
 11-12 September | Client Scripting | javascript
 18-16 September | Web Service | spring boot
