@@ -13,7 +13,7 @@ Here is course plan
 18-16 September |  Client Scripting   | Java script
 25-26 September | Web Service  | Spring REST
 2-3 October | Data Persistence  | 
-  |Midterm|  
+ Midterm |Midterm|  Midterm
 16-17  October | Advance Data Persistence | JPA
 30-31 October | Application Architecture Deployment| 3tier
 6-7 November | DevOps | web deployment
