@@ -20,3 +20,24 @@ Here is course plan
 13-14 November | Project |  
 20-21 November | Project |  
 27-28 November | Presentation |  
+
+
+Google Cloud Credit
+----------------
+
+Here is the URL you will need to access in order to request a Google Cloud coupon. You will be asked to provide your school email address and name. An email will be sent to you to confirm these details before a coupon is sent to you.
+
+[Student Coupon Retrieval Link](https://gcp.secure.force.com/GCPEDU?cid=7hE52vxZmrLOJ%2Bcs5iCFSDN085WuW4tq0KEvmqt8eTFbC%2F77i9zueGOWlRBW8SEf/)
+
+
+You will be asked for a name and email address, which needs to match your school domain. A confirmation email will be sent to you with a coupon code.
+
+You can request a coupon from the URL and redeem it until: 12/1/2023
+
+Coupon valid through: 8/1/2024
+
+You can only request ONE code per unique email address.
+
+
+
+Please contact me if you have any questions or issues.
