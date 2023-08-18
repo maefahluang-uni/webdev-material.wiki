@@ -1,8 +1,9 @@
 # 1305215 Web Application Development
+* Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
+* TA: Sittichai Tanduang, Sutussa Sanon
 
-<html>
-<body>
-Here is course plan
+Course Plan
+----------------
 
 | Dates | Content | Lab
 | ------------- | ------------- |------------- |
