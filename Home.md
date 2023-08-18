@@ -6,15 +6,15 @@ Here is course plan
 
 | Dates | Content | Lab
 | ------------- | ------------- |------------- |
-|21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | socket|
-|28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | servlet|
+|21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | Socket|
+|28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | Java Servlet|
 4-5 September | [Server Page & Integration Testing](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EaUH_reK2FdKvzPhYT3N7RsBRSjf0XRwrn3Soyy1zNtkdg?e=7DXxxD)| jsp
-11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp) | Spring mvc
+11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp) | Spring MVC
 18-16 September |  Client Scripting   | Java script
-25-26 September | Web Service  | Spring rest
+25-26 September | Web Service  | Spring REST
 2-3 October | Data Persistence  | 
 |Midterm|
-16-17  October | Advance Data Persistence | jpa
+16-17  October | Advance Data Persistence | JPA
 30-31 October | Application Architecture Deployment| 3tier
 6-7 November | DevOps | web deployment
 13-14 November | Project |  
