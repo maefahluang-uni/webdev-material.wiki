@@ -2,6 +2,8 @@
 * Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
 * TA: Sittichai Tanduang, Sutussa Sanon
 
+Google Meet: [here](https://meet.google.com/cfd-gwcj-szf)
+
 Course Plan
 ----------------
 
