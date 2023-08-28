@@ -4,7 +4,7 @@
 
 Google Meet: [here](https://meet.google.com/cfd-gwcj-szf)
 
-Liveshare: [link](https://prod.liveshare.vsengsaas.visualstudio.com/join?4D860E33092E9F929ED64BAE8196E62FD0F5)
+Liveshare: [link](https://prod.liveshare.vsengsaas.visualstudio.com/join?D8445DD7CA37DEA9B44A0F3C65302CAB5E3C)
 
 Course Plan
 ----------------
