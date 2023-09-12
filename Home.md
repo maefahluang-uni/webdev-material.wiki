@@ -15,13 +15,13 @@ Course Plan
 |28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | Java Servlet| [https://github.com/cnacha-mfu/sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet)
 4-5 September | [Server Page & Integration Testing](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EaUH_reK2FdKvzPhYT3N7RsBRSjf0XRwrn3Soyy1zNtkdg?e=7DXxxD)| jsp
 11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp)  | Spring MVC | [https://github.com/cnacha-mfu/sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc) <BR> [https://github.com/cnacha-mfu/sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
-18-16 September |  [Client Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EXmjvd-kG5hNgcQqJtMRi20B0mtagAjB0IM1XyoqxGOUew?e=i6Ru9p)  | Java script
-25-26 September | Web Service  | Spring REST
-2-3 October | Data Persistence  | 
+18-16 September |  Data Persistence  | Persistence | 
+25-26 September | Advance Data Persistence  | 
+2-3 October | Lab Test  | 
  Midterm |Midterm|  Midterm
-16-17  October | Advance Data Persistence | JPA
-30-31 October | Application Architecture Deployment| 3tier
-6-7 November | DevOps | web deployment
+16-17  October | Web Service | 
+30-31 October |Client-scripting | 
+6-7 November | DevOps | 
 13-14 November | Project |  
 20-21 November | Project |  
 27-28 November | Presentation |  
