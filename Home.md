@@ -16,7 +16,7 @@ Course Plan
 4-5 September | [Server Page & Integration Testing](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EaUH_reK2FdKvzPhYT3N7RsBRSjf0XRwrn3Soyy1zNtkdg?e=7DXxxD)| jsp
 11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp)  | Spring MVC | [https://github.com/cnacha-mfu/sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc) <BR> [https://github.com/cnacha-mfu/sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
 18-16 September |  [Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESzYDfivHEdGtiT8mWgjPIYB0XllGFmMZ4U2EEMxluvOhQ?e=N5vkWI)  | Persistence | [https://github.com/cnacha-mfu/sample-boot-persistence](https://github.com/cnacha-mfu/sample-boot-persistence)
-25-26 September | [Advance Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EQ1ULhYEDXZIm4q5nCaUjZMBRFtydYOTxOe_-DPnOZKODg?e=jyhSgP) | 
+25-26 September | [Advance Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EQ1ULhYEDXZIm4q5nCaUjZMBRFtydYOTxOe_-DPnOZKODg?e=jyhSgP) | Query & Relationship |
 2-3 October | Lab Test/Assignment  | 
  Midterm |Midterm|  Midterm
 16-17  October | Web Service | 
