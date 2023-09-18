@@ -11,8 +11,8 @@ Course Plan
 
 | Dates | Content | Lab | Sample
 | ------------- | ------------- |------------- |------------- |
-|21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | Socket| [https://github.com/cnacha-mfu/sample-web-socket](https://github.com/cnacha-mfu/sample-web-socket)
-|28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | Java Servlet| [https://github.com/cnacha-mfu/sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet)
+|21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | Socket| [socket](https://github.com/cnacha-mfu/sample-web-socket)
+|28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | Java Servlet| [servlet](https://github.com/cnacha-mfu/sample-web-servlet)
 4-5 September | [Server Page & Integration Testing](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EaUH_reK2FdKvzPhYT3N7RsBRSjf0XRwrn3Soyy1zNtkdg?e=7DXxxD)| jsp
 11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp)  | Spring MVC | [mvc](https://github.com/cnacha-mfu/sample-boot-mvc) <BR> [basic](https://github.com/cnacha-mfu/sample-boot-basic)
 18-16 September |  [Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESzYDfivHEdGtiT8mWgjPIYB0XllGFmMZ4U2EEMxluvOhQ?e=N5vkWI)  | Persistence | [persistence](https://github.com/cnacha-mfu/sample-boot-persistence)
