@@ -21,9 +21,9 @@ Course Plan
 25-26 September | [Advance Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EQ1ULhYEDXZIm4q5nCaUjZMBRFtydYOTxOe_-DPnOZKODg?e=jyhSgP) | Query & Relationship | [relationship](https://github.com/cnacha-mfu/sample-boot-persistence/tree/relationships)
 2-3 October | Lab Test/Assignment  | 
  Midterm |Midterm|  Midterm
-16-17  October | Web Service | 
-30-31 October |Client-scripting | 
-6-7 November | DevOps | 
+16-17  October | DevOps  | 
+30-31 October |Project workshop 1 | 
+6-7 November | Project workshop 2 | 
 13-14 November | Project |  
 20-21 November | Project |  
 27-28 November | Presentation |  
