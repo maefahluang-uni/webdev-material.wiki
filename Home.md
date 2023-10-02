@@ -6,7 +6,7 @@ Google Meet: [here](https://meet.google.com/cfd-gwcj-szf)
 
 Liveshare: [link](https://prod.liveshare.vsengsaas.visualstudio.com/join?057F43E8B926F746B9FF5866FAE0B33F67CD)
 
-Sample Exam Questions: [here](https://mfuacth-my.sharepoint.com/:w:/g/personal/nacha_cho_mfu_ac_th/EWRaqN5DcLpHjVzB4YQnaQIB58XFZYD8w99GDa9uhp6wGw?e=YhJ73p)
+
 
 Lab check: [here](https://mfuacth-my.sharepoint.com/:x:/g/personal/nacha_cho_mfu_ac_th/EQqB5WW6uaBLum_Sk0fhcUsBWJhBjavA8NFkNYLT19dLzw?e=HIann7)
 _**If you find problem in this lab check, please contact me in the class (no email/messager)**_
