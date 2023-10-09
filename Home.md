@@ -24,7 +24,7 @@ Course Plan
 25-26 September | [Advance Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EQ1ULhYEDXZIm4q5nCaUjZMBRFtydYOTxOe_-DPnOZKODg?e=jyhSgP) | Query & Relationship | [relationship](https://github.com/cnacha-mfu/sample-boot-persistence/tree/relationships)
 2-3 October | Lab Test/Assignment  | 
  Midterm |Midterm|  Midterm
-16-17  October | Container  | Docker 
+16-17  October | [CD](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EW04no-rXzNIhb9SCLo17uQBTVMFBCz1vCay_irFh4ITRw?e=4A7nV6) | Google Cloud Build 
 30-31 October |Project workshop 1 | 
 6-7 November | Project workshop 2 | 
 13-14 November | Project |  
