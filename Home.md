@@ -25,8 +25,8 @@ Course Plan
 2-3 October | Lab Test/Assignment  | 
  Midterm |Midterm|  Midterm
 16-17  October | [CD](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EW04no-rXzNIhb9SCLo17uQBTVMFBCz1vCay_irFh4ITRw?e=4A7nV6) | Google Cloud Build 
-30-31 October | Holidays | 
-6-7 November | Project workshop  | Meet at lab
+24-24October | Holidays | 
+30-31 October| Project workshop  | Meet at lab
 13-14 November | Project |  
 20-21 November | Project |  
 27-28 November | Presentation |  
