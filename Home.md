@@ -4,6 +4,10 @@
 
 Project requirement: [here](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EeRMY1vXutxBntGw4DxIBqkBYHXqgdXak-slV7LmVf6mZQ?e=JO6AVc)
 
+Project Consulting Hours (6-28 Nov):
+  - Monday  13:00-15:00
+  - Tuesday 13:00-15:00
+
 Google Meet: [here](https://meet.google.com/cfd-gwcj-szf)
 
 Liveshare: [link](https://prod.liveshare.vsengsaas.visualstudio.com/join?057F43E8B926F746B9FF5866FAE0B33F67CD)
