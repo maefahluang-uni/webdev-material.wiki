@@ -4,7 +4,7 @@
 
 Project requirement: [here](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EeRMY1vXutxBntGw4DxIBqkBYHXqgdXak-slV7LmVf6mZQ?e=JO6AVc)
 
-Project Consulting Hours (6-28 Nov):
+Project Consulting Hours (6-28 Nov) at SE Lab (S7):
   - Monday  13:00-15:00
   - Tuesday 13:00-15:00
 
