@@ -1,6 +1,6 @@
 # 1305215 Web Application Development
 * Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
-* TA: Sittichai Tanduang, Sutussa Sanon
+* TA: Sittichai Tanduang
 
 Project requirement: [here](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EeRMY1vXutxBntGw4DxIBqkBYHXqgdXak-slV7LmVf6mZQ?e=JO6AVc)
 
@@ -43,14 +43,13 @@ Google Cloud Credit
 
 Here is the URL you will need to access in order to request a Google Cloud coupon. You will be asked to provide your school email address and name. An email will be sent to you to confirm these details before a coupon is sent to you.
 
-[Student Coupon Retrieval Link](https://gcp.secure.force.com/GCPEDU?cid=7hE52vxZmrLOJ%2Bcs5iCFSDN085WuW4tq0KEvmqt8eTFbC%2F77i9zueGOWlRBW8SEf/)
-
+[Student Coupon Retrieval Link](https://gcp.secure.force.com/GCPEDU?cid=xSqVZhW3ZZ3qwHdkmi8L3dalUglk0xOhd32KkOkjsI1yXWCVsBPgJzwd4vunwWGp/)
 
 You will be asked for a name and email address, which needs to match your school domain. A confirmation email will be sent to you with a coupon code.
 
 You can request a coupon from the URL and redeem it until: 12/1/2023
 
-Coupon valid through: 8/1/2024
+Coupon valid through: 7/21/2025
 
 You can only request ONE code per unique email address.
 
