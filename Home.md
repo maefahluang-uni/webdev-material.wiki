@@ -2,25 +2,25 @@
 * Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
 * TA: Sittichai Tanduang
 
-Course Plan
-----------------
+Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoekPxxgg7Ku?usp=drive_link)
 
-| Dates | Content | Lab | Sample
-| ------------- | ------------- |------------- |------------- |
-|21-22 August | [Course Introduction](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ES4Ap5sO3FZGkGXFnp4e6qsBIWSRgHsDpA3jlCgtHs5uyg?e=SNZfhW) <br /> [Network Programming](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESePyZpNBNdPuIFK1qXm8IEBJKZ999-SaDn84suTHcZ9rw?e=egiAKe) | Socket| [socket](https://github.com/cnacha-mfu/sample-web-socket)
-|28-29 August | [Server-side Scripting](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EUiIGTlfWUVDhC8OmjBiFyUBPojzmV-C3LJLM4y5UjAYfw?e=LNfg4D) | Java Servlet| [servlet](https://github.com/cnacha-mfu/sample-web-servlet)
-4-5 September | [Server Page & Integration Testing](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EaUH_reK2FdKvzPhYT3N7RsBRSjf0XRwrn3Soyy1zNtkdg?e=7DXxxD)| JSP | [JSP](https://github.com/cnacha-mfu/sample-web-servlet/tree/jsp)
-11-12 September | [MVC](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ERdqpEHIVGtKqUSSHQ24CQsBcDkMg0evXOW-C2Z71IdvNg?e=jlbCnp)  | Spring MVC | [mvc](https://github.com/cnacha-mfu/sample-boot-mvc) <BR> [basic](https://github.com/cnacha-mfu/sample-boot-basic)
-18-16 September |  [Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/ESzYDfivHEdGtiT8mWgjPIYB0XllGFmMZ4U2EEMxluvOhQ?e=N5vkWI)  | Persistence | [persistence](https://github.com/cnacha-mfu/sample-boot-persistence)
-25-26 September | [Advance Data Persistence](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EQ1ULhYEDXZIm4q5nCaUjZMBRFtydYOTxOe_-DPnOZKODg?e=jyhSgP) | Query & Relationship | [relationship](https://github.com/cnacha-mfu/sample-boot-persistence/tree/relationships)
-2-3 October | Lab Test/Assignment  | 
- Midterm |Midterm|  Midterm
-16-17  October | [CD](https://mfuacth-my.sharepoint.com/:p:/g/personal/nacha_cho_mfu_ac_th/EW04no-rXzNIhb9SCLo17uQBTVMFBCz1vCay_irFh4ITRw?e=4A7nV6) | Google Cloud Build 
-24-24October | Holidays | 
-30-31 October| Project workshop  | Meet at lab
-13-14 November | Project |  
-20-21 November | Project |  
-27-28 November | Presentation |  
+Course Plan
+-----------------
+| No | Date               | Content                              | Lab        |
+|----|--------------------|--------------------------------------|------------|
+| 1  | 5-9 August         | Introduction & Network               | lab-network|
+| 2  | 19-23 August       | Day off                              |            |
+| 3  | 26-30 August       | Server side scripting & Server page scripting | lab-jsp   |
+| 4  | 2-6 September      | MVC Architecture                     | lab-mvc    |
+| 5  | 9-13 September     | Client-side scripting                |            |
+| 6  | 16-20 September    | Web Service                          | lab-boot   |
+| 7  | 23-27 September    | Data Persistence                     | lab-jpa    |
+| 8  | 7-11 October       | Query and Relationship               | lab-data   |
+| 9  | 21-25 October      | 3 tier Architecture                  | lab-3tier  |
+| 10 | 28-1 November      | Lab Test                             |            |
+| 11 | 4-8 November       | Cloud Deployment                     | lab-cd     |
+| 12 | 11-15 November     | Project Consultancy                  |            |
+| 13 | 18-22 November     | Presentation                         |            |
 
 
 Google Cloud Credit
