@@ -2,6 +2,10 @@
 * Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
 * TA: Sittichai Tanduang
 
+## Rooms 
+Monday C1 313, S1 101
+Friday C1 311, S1 201 
+
 Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoekPxxgg7Ku?usp=drive_link)
 
 Course Plan
