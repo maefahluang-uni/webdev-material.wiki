@@ -10,19 +10,18 @@ Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoek
 
 Course Plan
 
-No | Date | Content | Lab
 -- | -- | -- | --
 1 | 5-9 August | Introduction & Network | lab-network
-2 | 19-23 August | Day Off |  
-3 | 26-30 August | Server side scripting & Server page scripting | lab-jsp
-4 | 2-6 September | MVC Architecture | lab-mvc
-5 | 9-13 September | Web Service | lab-boot
-6 | 16-20 September | Client-side scripting |  
-7 | 23-27 September | Data Persistence | lab-jpa
-8 | 7-11 October | Query and Relationship | lab-data
-9 | 21-25 October | 3 tier Architecture | lab-3tier
-10 | 28-1 November | Lab Test |  
-11 | 4-8 November | Cloud Deployment | lab-cd
+2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp
+3 | 26-30 August | MVC Architecture | lab-mvc
+4 | 2-6 September | Web Service | lab-boot
+5 | 9-13 September | Client-side scripting |  
+6 | 16-20 September | Data Persistence | lab-jpa
+7 | 23-27 September | Query and Relationship | lab-data
+8 | 7-11 October | 3 tier Architecture | lab-3tier
+9 | 21-25 October | Lab Test |  
+10 | 28-1 November | Cloud Deployment | lab-cd
+11 | 4-8 November | Project Consultancy |  
 12 | 11-15 November | Project Consultancy |  
 13 | 18-22 November | Presentation |  
 
