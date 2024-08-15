@@ -10,6 +10,7 @@ Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoek
 
 Course Plan
 
+No | Date | Content | Lab
 -- | -- | -- | --
 1 | 5-9 August | Introduction & Network | lab-network
 2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp
@@ -24,6 +25,8 @@ Course Plan
 11 | 4-8 November | Project Consultancy |  
 12 | 11-15 November | Project Consultancy |  
 13 | 18-22 November | Presentation |  
+
+
 
 
 Google Cloud Credit
