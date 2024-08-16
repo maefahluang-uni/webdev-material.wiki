@@ -8,7 +8,7 @@
 
 Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoekPxxgg7Ku?usp=drive_link)
 
-Course Plan
+## Course Plan
 
 No | Date | Content | Lab | Sample
 -- | -- | -- | -- | --
