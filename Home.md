@@ -13,7 +13,7 @@ Course Plan
 No | Date | Content | Lab | Sample
 -- | -- | -- | -- | --
 1 | 5-9 August | Introduction & Network | lab-network | [sample-web-socket](https://github.com/cnacha-mfu/sample-web-socket)
-2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp | [sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet)
+2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp | [sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet/tree/jsp)
 3 | 26-30 August | MVC Architecture | lab-mvc | [sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc)
 4 | 2-6 September | Web Service | lab-boot | [sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
 5 | 9-13 September | Client-side scripting | lab-ajax |  [sample-boot-ajax](https://github.com/cnacha-mfu/sample-boot-basic/tree/with-client)
