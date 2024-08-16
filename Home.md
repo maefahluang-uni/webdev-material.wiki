@@ -10,13 +10,13 @@ Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoek
 
 Course Plan
 
-No | Date | Content | Lab
--- | -- | -- | --
-1 | 5-9 August | Introduction & Network | lab-network
-2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp
-3 | 26-30 August | MVC Architecture | lab-mvc
-4 | 2-6 September | Web Service | lab-boot
-5 | 9-13 September | Client-side scripting |  
+No | Date | Content | Lab | Sample
+-- | -- | -- | -- | --
+1 | 5-9 August | Introduction & Network | lab-network | [sample-web-socket](https://github.com/cnacha-mfu/sample-web-socket)
+2 | 19-23 August | Server side scripting & Server page scripting | lab-jsp | [sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet)
+3 | 26-30 August | MVC Architecture | lab-mvc | [sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc)
+4 | 2-6 September | Web Service | lab-boot | [sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
+5 | 9-13 September | Client-side scripting |  |  [sample-boot-ajax](https://github.com/cnacha-mfu/sample-boot-basic/tree/with-client)
 6 | 16-20 September | Data Persistence | lab-jpa
 7 | 23-27 September | Query and Relationship | lab-data
 8 | 7-11 October | 3 tier Architecture | lab-3tier
