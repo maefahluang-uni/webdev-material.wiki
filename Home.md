@@ -1,6 +1,6 @@
 # 1305215 Web Application Development
 * Lecturer: Asst. Prof. Dr. Nacha Chondamrongkul
-* TA: Sittichai Tanduang
+* TA: Sittichai Tanduang & 3rd Year Students
 
 ## Rooms 
 - Section 1 - Monday C1 313, S1 101
