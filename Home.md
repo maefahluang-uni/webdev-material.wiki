@@ -19,6 +19,7 @@ No | Date | Content | Lab | Sample
 5 | 9-13 September | Client-side scripting | lab-ajax |  [sample-boot-ajax](https://github.com/cnacha-mfu/sample-boot-basic/tree/with-client)
 6 | 16-20 September | Data Persistence | lab-jpa
 7 | 23-27 September | Query and Relationship | lab-data
+-- | -- | Midterm Exam | -- | --
 8 | 7-11 October | 3 tier Architecture | lab-3tier
 9 | 21-25 October | Lab Test |  
 10 | 28-1 November | Cloud Deployment | lab-cd
