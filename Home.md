@@ -20,7 +20,7 @@ No | Date | Content | Lab | Sample
 6 | 16-20 September | Data Persistence | lab-jpa | [sample-boot-jpa](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-customer)
 7 | 23-27 September | Query and Relationship | lab-data | [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
 -- | -- | Midterm Exam | -- | --
-8 | 7-11 October | 3 tier Architecture | lab-3tier
+8 | 7-11 October | ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
 9 | 21-25 October | Lab Test |  
 10 | 28-1 November | Cloud Deployment | lab-cd
 11 | 4-8 November | Project Consultancy |  
