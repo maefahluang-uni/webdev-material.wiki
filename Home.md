@@ -21,11 +21,12 @@ No | Date | Content | Lab | Sample
 7 | 23-27 September | Query and Relationship | lab-data | [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
 -- | -- | Midterm Exam | -- | --
 8 | 7-11 October | No Classs with Assignment | | Submission: 18 Oct.
-9 | 21-25 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
-10 | 28-1 November | Cloud Deployment | lab-cd
-11 | 4-8 November | Project Consultancy |  
-12 | 11-15 November | Project Consultancy |  
-13 | 18-22 November | Presentation |  
+9 | 14-18 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
+10 | 21-25 October | Cloud Deployment | lab-cd
+11 | 28-1 November | Project Consultancy | 
+12 | 4-8 November | Project Consultancy |  
+13 | 11-15 November | Project Consultancy |  
+14 | 18-22 November | Presentation |  
 
 
 
