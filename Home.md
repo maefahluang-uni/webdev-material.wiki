@@ -5,7 +5,7 @@
 ## Rooms 
 - Section 1 - Monday E4-A 616, S1 401
 
-Slides - [here](https://drive.google.com/drive/folders/12N7lPZrs9JyhXdXS-KhTRoekPxxgg7Ku?usp=drive_link)
+Slides - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
 
 ## Course Plan
 
