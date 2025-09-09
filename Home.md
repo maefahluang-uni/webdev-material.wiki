@@ -18,7 +18,7 @@ No | Date | Content | Lab | Sample
 3 | 25 August | MVC Architecture | lab-mvc | [sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc)
 4 | 1 September | Web Service | lab-boot | [sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
 6 | 8 September | Data Persistence | lab-data| [sample-boot-jpa](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-customer)
-7 | 15 September | Query and Relationship | lab-datarelation | [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
+7 | 15 September | Query and Relationship | lab-relation| [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
 5 | 22 September | Client-side scripting | lab-ajax |  [sample-boot-ajax](https://github.com/cnacha-mfu/sample-boot-basic/tree/with-client)
 -- | 5 October | Midterm Exam |
 8 | 6 October | Lab Test | | 
