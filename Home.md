@@ -21,10 +21,11 @@ No | Date | Content | Lab | Sample
 7 | 15 September | Query and Relationship | lab-relation| [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
 5 | 22 September | Client-side scripting | lab-fullstack|  [sample-boot-fullstack](https://github.com/cnacha-mfu/sample-boot-fullstack)
 -- | 5 October | Midterm Exam |
-8 | 6 October | Lab Test | | 
-9 |  20 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
-10 | 27 October | Cloud Deployment | lab-cd
-11 | 3 November | Project Consultancy | 
-12 | 10 November | Project Consultancy |  
-13 | 17 November | Presentation |  
+9 |  6 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
+10 | 13 October | Cloud Deployment | lab-cd
+11 | 20 October | Lab Test | 15:00-17:00 S1
+11 | 27 October | Project Consultancy | 
+12 | 3 November | Project Consultancy | 
+13 | 10 November | Project Consultancy |  
+14 | 17 November | Presentation |  
 -- | 3 December| Final Exam | 
