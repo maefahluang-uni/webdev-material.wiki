@@ -5,7 +5,7 @@
 ## Rooms 
 - Section 1 - Monday E4-A 616, S1 401
 
-Video - [here](#)
+Video - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
 
 Slides - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
 
