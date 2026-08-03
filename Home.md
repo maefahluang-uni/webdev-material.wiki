@@ -3,7 +3,9 @@
 * TA: Sittichai Tanduang & 3rd Year Students
 
 ## Rooms 
-- Section 1 - Monday E4-A 616, S1 401
+- Section 1-2 - Monday C1 314
+- Section 1 - Monday S1 201
+- Section 2 - Wednesday S1 202
 
 Video - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
 
