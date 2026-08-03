@@ -26,7 +26,7 @@ No | Date | Content | Lab | Sample
 -- | 4 October | Midterm Exam |
 9 | 5 October | Cloud Deployment | lab-cd
 10 | 12 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
-11 | 19 October | Lab Test | 15:00-17:00 S1
+11 | 19 October | Lab Test | S1
 11 | 26 October | Project Consultancy | 
 12 | 2 November | Project Consultancy | 
 13 | 9 November | Project Consultancy |  
