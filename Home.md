@@ -20,8 +20,8 @@ No | Date | Content | Lab | Sample
 2 | 17 August | Server side scripting & Server page scripting | lab-jsp | [sample-web-servlet](https://github.com/cnacha-mfu/sample-web-servlet)
 3 | 24 August | MVC Architecture | lab-mvc | [sample-boot-mvc](https://github.com/cnacha-mfu/sample-boot-mvc)
 4 | 31 August | Web Service | lab-boot | [sample-boot-basic](https://github.com/cnacha-mfu/sample-boot-basic)
-6 | 7 September | Data Persistence | lab-data| [sample-boot-jpa](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-customer)
-7 | 14 September | Query and Relationship | lab-relation| [sample-boot-data](https://github.com/cnacha-mfu/sample-boot-basic/tree/add-relation)
+6 | 7 September | Data Persistence | lab-data| [sample-boot-jpa](https://github.com/cnacha-mfu/sample-boot-jpa)
+7 | 14 September | Query and Relationship | lab-relation| [sample-boot-relation](https://github.com/cnacha-mfu/sample-boot-relation)
 8 | 21 September | Client-side scripting | lab-fullstack|  [sample-boot-fullstack](https://github.com/cnacha-mfu/sample-boot-fullstack)
 -- | 4 October | Midterm Exam |
 9 | 5 October | Cloud Deployment | lab-cd
