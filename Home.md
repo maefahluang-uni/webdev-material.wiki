@@ -7,7 +7,7 @@
 - Section 1 - Monday S1 201
 - Section 2 - Wednesday S1 202
 
-Video - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
+Video - [here](https://drive.google.com/drive/folders/1imdtkp9dZDQ6ISvYdbjj7QS0fVKcUNIn?usp=sharing)
 
 Slides - [here](https://drive.google.com/drive/folders/1mxngEyk8bLnK_iEezykt5ge4SXlz4sXN?usp=sharing)
 
