@@ -25,8 +25,8 @@ No | Date | Content | Lab | Sample
 8 | 21 September | Client-side scripting | lab-fullstack|  [sample-boot-fullstack](https://github.com/cnacha-mfu/sample-boot-fullstack)
 -- | 4 October | Midterm Exam |
 9 | 5 October | Cloud Deployment | lab-cd
-10 | 12 October |  ReactJS | lab-react |  [sample-boot-react](https://github.com/cnacha-mfu/sample-boot-react)
-11 | 19 October | Lab Test | S1
+10 | 12/14 October |  Lab Test  | S1  
+11 | 19 October | Project Consultancy | S1
 11 | 26 October | Project Consultancy | 
 12 | 2 November | Project Consultancy | 
 13 | 9 November | Project Consultancy |  
