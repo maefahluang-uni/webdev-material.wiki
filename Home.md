@@ -24,8 +24,8 @@ No | Date | Content | Lab | Sample
 7 | 14 September | Query and Relationship | lab-relation| [sample-boot-relation](https://github.com/cnacha-mfu/sample-boot-relation)
 8 | 21 September | Client-side scripting | lab-fullstack|  [sample-boot-fullstack](https://github.com/cnacha-mfu/sample-boot-fullstack)
 -- | 4 October | Midterm Exam |
-9 | 5 October | Cloud Deployment | lab-cd
-10 | 12/14 October |  Lab Test  | S1  
+9 | 5/7 October | Lab Test | 
+10 | 12 October |  Cloud Deployment  | lab-cd
 11 | 19 October | Project Consultancy | S1
 11 | 26 October | Project Consultancy | 
 12 | 2 November | Project Consultancy | 
